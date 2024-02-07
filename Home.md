@@ -11,7 +11,7 @@ Welcome to the connect-your-tribe-profile-card wiki!
 ## Sprint planning
 
 ### Week 1:
-- [ ] Eerste versie visitekaartje klaar
+- [x] Eerste versie visitekaartje klaar
 
 ### Week 2:
 - [ ] Werkende squadpage klaar
