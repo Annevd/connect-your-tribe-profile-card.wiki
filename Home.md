@@ -22,8 +22,8 @@ Welcome to the connect-your-tribe-profile-card wiki!
 
 ## DoD
 
-- [ ] Je hebt je visitekaartje gemaakt met Node
-- [ ] Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl
-- [ ] Je kaartje is gepubliceerd via cyclic.sh
-- [ ] Het eindresultaat is gedocumenteerd in de Wiki aan de hand van de DLC
+- [x] Je hebt je visitekaartje gemaakt met Node
+- [x] Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl
+- [x] Je kaartje is gepubliceerd via cyclic.sh
+- [x] Het eindresultaat is gedocumenteerd in de Wiki aan de hand van de DLC
 
